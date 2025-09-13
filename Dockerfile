@@ -10,6 +10,3 @@ COPY . /usr/src
 
 EXPOSE 8080
 CMD ["npm", "start"]
-
-EXPOSE 8080
-CMD ["npm", "start"]
